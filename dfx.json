@@ -1,0 +1,25 @@
+{
+  "canisters": {
+    "insurance_platform_backend": {
+      "main": "src/insurance_platform_backend/main.mo",
+      "type": "motoko"
+    },
+    "insurance_platform_frontend": {
+      "dependencies": [
+        "insurance_platform_backend"
+      ],
+      "source": [
+        "src/insurance_platform_frontend/assets"
+      ],
+      "type": "assets"
+    }
+  },
+  "defaults": {
+    "build": {
+      "args": "",
+      "packtool": ""
+    }
+  },
+  "output_env_file": ".env",
+  "version": 1
+}
