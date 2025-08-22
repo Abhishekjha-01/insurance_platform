@@ -1,0 +1,30 @@
+{
+  "canisters": {
+    "insurance_platform_backend": {
+      "candid": "src/insurance_platform_backend/insurance_platform_backend.did",
+      "package": "insurance_platform_backend",
+      "type": "rust"
+    },
+    "insurance_platform_frontend": {
+      "dependencies": [
+        "insurance_platform_backend"
+      ],
+      "frontend": {
+        "entrypoint": "src/insurance_platform_frontend/src/index.html"
+      },
+      "source": [
+        "src/insurance_platform_frontend/assets",
+        "dist/insurance_platform_frontend/"
+      ],
+      "type": "assets"
+    }
+  },
+  "defaults": {
+    "build": {
+      "args": "",
+      "packtool": ""
+    }
+  },
+  "output_env_file": ".env",
+  "version": 1
+}
