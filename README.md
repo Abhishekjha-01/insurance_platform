@@ -129,8 +129,6 @@ Make sure to configure dfx.json and environment variables as needed.
 
 Quickstart Guide
 
-Motoko Docs
-
 DFX CLI Reference
 
 🧪 Notes
